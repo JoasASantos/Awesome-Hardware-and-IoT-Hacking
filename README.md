@@ -1029,6 +1029,7 @@ https://drive.google.com/drive/u/0/folders/12Mvq6kE2HJDwN2CZhEGWizyWt87YunkU
 - ELM327 - The de facto chipset that's very cheap and can be used to connect to CAN devices.
 - GoodThopter12 - Crafted by a well-known hardware hacker, this board is a general board that can be used for exploration of automotive networks.
 - USB2CAN - Cheap USB to CAN connector that will register a device on linux that you can use to get data from a CAN network.
+- CSS Electronics CANsub - USB and Ethernet CAN interface with an open API, usable from python-can, SavvyCAN and SocketCAN on Linux.
 - Intrepid Tools - Expensive, but extremely versatile tools specifically designed for reversing CAN and other vehicle communication protocols.
 - Red Pitaya - Replaces expensive measurement tools such as oscilloscopes, signal generators, and spectrum analyzers. Red Pitaya has LabView and Matlab interfaces, and you can write your own tools and applications for it. It even supports extensions for things like Arduino shields.
 - ChipWhisperer - A system for side-channel attacks, such as power analysis and clock glitching.
