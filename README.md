@@ -1037,6 +1037,7 @@ Hardware hacking is the practice of understanding, interacting with and legitima
 - [CanCat](https://github.com/atlas0fd00m/CanCat) - Swiss-army knife for interacting with live CAN data.
 - [Wireshark](https://www.wireshark.org/) - Packet analyzer with CAN and automotive protocol dissectors.
 - [SavvyCAN](https://www.savvycan.com/) - Cross-platform CAN bus reverse engineering and analysis tool.
+- [UDS and OBD2 Message Decoder](https://ocsaly.com/tools/uds-obd2-decoder/) - Free browser tool that joins ISO-TP frames from candump or ELM327 output and explains every byte, including negative response codes and DTC status bits.
 - [ICSim](https://github.com/zombieCraig/ICSim) - Instrument Cluster Simulator for learning CAN bus messaging.
 - [openpilot](https://github.com/commaai/openpilot) - Open-source driving agent for a long list of supported cars.
 - [OpenXC](https://github.com/openxc/openxc-python) - Python and Android libraries for the OpenXC vehicle platform.
