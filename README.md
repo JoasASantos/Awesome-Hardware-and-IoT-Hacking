@@ -170,6 +170,7 @@ Hardware hacking is the practice of understanding, interacting with and legitima
 - [OWASP IoT Top 10 2018 Mapping Project](https://scriptingxss.gitbook.io/owasp-iot-top-10-mapping-project/) - Maps the OWASP IoT Top 10 to practical tests and tools.
 - [Reflecting upon OWASP Top 10 IoT Vulnerabilities](https://web.archive.org/web/2020/https://embedi.org/blog/reflecting-upon-owasp-top-10-iot-vulnerabilities/) - Critical review of the OWASP IoT Top 10 in practice.
 - [IoT Security Wiki](https://iotsecuritywiki.com/) - Knowledge base on IoT standards, protocols and security testing.
+- [EU Cyber Resilience Act Scope Checker](https://cyberresilienceactdirectory.com/tools/scope-checker) - Free checker for whether a connected hardware or software product falls under the EU Cyber Resilience Act and which product class may apply. (commercial)
 
 ### Learn the Hardware Hacking Mindset
 
